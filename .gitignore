@@ -1,0 +1,42 @@
+/vendor/
+/node_modules/
+/.env
+/.env.backup
+/.env.production
+/.phpunit.result.cache
+Homestead.json
+Homestead.yaml
+auth.json
+npm-debug.log
+yarn-error.log
+/.fleet
+/.idea
+/.vscode
+/.zed
+
+# Laravel specific
+storage/*.key
+storage/logs/*.log
+storage/framework/cache/data/*
+storage/framework/sessions/*
+storage/framework/testing/*
+storage/framework/views/*
+bootstrap/cache/*.php
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Docker (optional - include if you want to version control docker files)
+# /docker/
+# docker-compose.yml
+# Dockerfile
+
+# Testing
+/coverage
+.phpunit.cache
+
+# Build files
+/public/hot
+/public/storage
+/public/build
